@@ -494,8 +494,8 @@
       }
     },
     {
-      "id": "2026-05-23T08:53:34.176Z-91988a19",
-      "captured_at": "2026-05-23T08:53:34.176Z",
+      "id": "2026-05-22T08:18:43.371Z-89273291",
+      "captured_at": "2026-05-22T08:18:43.371Z",
       "vector": [
         0,
         0,
@@ -544,17 +544,17 @@
           "error": "fetch-failed"
         }
       },
-      "npm_headline_total": 4595811,
+      "npm_headline_total": 4440814,
       "npm": {
-        "claude-flow": 785214,
-        "ruflo": 341975,
-        "@claude-flow/cli": 589175,
-        "@claude-flow/memory": 318622,
-        "agentdb": 1571065,
-        "agentic-flow": 989760
+        "claude-flow": 775087,
+        "ruflo": 319806,
+        "@claude-flow/cli": 565255,
+        "@claude-flow/memory": 298696,
+        "agentdb": 1520318,
+        "agentic-flow": 961652
       }
     }
   ],
-  "updated_at": "2026-05-23T08:53:34.176Z",
+  "updated_at": "2026-05-22T08:18:43.371Z",
   "snapshot_count": 3
 }
